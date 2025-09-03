@@ -1,0 +1,63 @@
+# Uppgift 1
+
+addition =  10 + 5
+print("10 + 5 =", addition)
+
+subtraction = 10 - 5
+print("10 - 5 =", subtraction)
+
+multiplication = 10 * 5
+print("10 * 5 =", multiplication)
+
+division = 10 / 5
+print("10 / 5 =", division)
+
+exp = 10 ** 5
+print("10 ** 5 =", exp)
+
+modulus = 10 % 5
+print("10 % 5 =", modulus)
+
+floor_division = 10 // 5
+print("10 // 5 =", floor_division)
+
+
+
+# Uppgift 2
+
+name = input("Vad heter du? ")
+age = input("Hur gammal är du? ")
+print("Hej", name + "!", "Du är", age, "år gammal.")
+
+
+
+# Uppgift 3
+
+number1 = float(input("Ange det första talet: "))
+number2 = float(input("Ange det andra talet: "))
+product = number1 * number2
+print("Produkten av", number1, "och", number2, "är", product)
+
+
+# Uppgift 4
+
+height = float(input("Ange din längd i meter: "))
+weight = float(input("Ange din vikt i kg: "))
+
+height2 = (height**2)
+BMI = (weight / height2) 
+print("Din BMI är: ", BMI )
+
+
+# Uppgift 5
+
+age_years = int(input("Ange din ålder i år: "))
+weeks_lived = age_years * 52
+print("Du har levt i ungefär", weeks_lived, "veckor.")
+
+
+# Uppgift 6
+
+kg = float(input("Ange din vikt i kilogram: "))
+lbs = kg * 2.20462
+print("Din vikt i pounds (lbs) är:", (lbs, 2))
